@@ -1,0 +1,8 @@
+# Blueprint Render untuk Panggungku (Static Site, alamat gratis *.onrender.com)
+# File ini diletakkan di root repo GitHub. Di Render: New > Blueprint, pilih repo ini.
+services:
+  - type: web
+    name: panggungku
+    env: static
+    buildCommand: echo "Panggungku static site - tidak perlu build"
+    staticPublishPath: .

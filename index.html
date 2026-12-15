@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panggungku — Sewa Panggung untuk Acaramu</title>
+<meta name="description" content="Panggungku: cari, pesan, dan bayar sewa panggung untuk pernikahan, konser, festival, seminar, dan acara lainnya.">
+<link rel="stylesheet" href="styles.css?v=1">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" onclick="go('home');return false;">
+    <span class="brand-mark">🎭</span>
+    <span>Panggungku</span>
+  </a>
+  <nav id="mainNav" class="main-nav" aria-label="Navigasi utama"></nav>
+  <div id="sessionBox" class="session-box"></div>
+</header>
+
+<main id="app" class="app" aria-live="polite"></main>
+
+<footer class="footer">
+  <strong>Panggungku</strong>
+  <span>Versi publik statis untuk alamat gratis. Katalog awal adalah data contoh; pembayaran tercatat di browser ini dan belum terhubung ke payment gateway asli.</span>
+</footer>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="app.js?v=1"></script>
+</body>
+</html>
